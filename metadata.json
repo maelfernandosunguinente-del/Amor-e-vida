@@ -1,0 +1,6 @@
+{
+  "name": "Paquera & Frases",
+  "description": "Frases de psicologia, amor, motivação, cantadas picantes e cantada do dia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
